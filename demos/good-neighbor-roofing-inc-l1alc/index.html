@@ -5,195 +5,313 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Good Neighbor Roofing, Inc. | Roofing Contractor in Tampa, FL</title>
-<meta name="description" content="Good Neighbor Roofing, Inc. is a Tampa, FL roofing contractor rated 4.7 stars from 25 reviews. Call (813) 428-6999.">
+<meta name="description" content="Good Neighbor Roofing, Inc. – Tampa roofing contractor rated 4.7 stars from 25 Google reviews. Call (813) 428-6999 for a free estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{navy:'#0b1624',ink:'#101e30',steel:'#1a2b42',amber:'#ffb400',flame:'#ff6a13'},fontFamily:{head:['Oswald','sans-serif'],body:['Manrope','sans-serif']}}}}
+</script>
 <style>
-  html{scroll-behavior:smooth}
-  body{padding-top:56px}
-  @media(min-width:640px){body{padding-top:40px}}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;background:#0b1624;color:#e8eef6}
+.stripes{background-image:repeating-linear-gradient(135deg,rgba(255,180,0,.06) 0 2px,transparent 2px 22px)}
+.shingle{background-image:radial-gradient(circle at 50% 0,rgba(255,255,255,.05) 0 38%,transparent 39%);background-size:34px 22px}
+.hero-glow{background:radial-gradient(60% 60% at 85% 10%,rgba(255,106,19,.28),transparent 70%),radial-gradient(50% 50% at 0% 100%,rgba(255,180,0,.12),transparent 70%)}
+.btn{transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px -8px rgba(255,150,0,.6)}
+.card{transition:transform .25s,border-color .25s,background .25s}
+.card:hover{transform:translateY(-6px);border-color:#ffb400;background:#1d3050}
+.roofline{clip-path:polygon(0 100%,0 60%,50% 0,100% 60%,100% 100%)}
+.cut{clip-path:polygon(0 0,100% 0,100% 85%,0 100%)}
+.cut-top{clip-path:polygon(0 15%,100% 0,100% 100%,0 100%)}
+details summary{list-style:none;cursor:pointer}
+details summary::-webkit-details-marker{display:none}
+details[open] .plus{transform:rotate(45deg)}
+.plus{transition:transform .2s}
+input,textarea{background:#0b1624;border:1px solid #2b4263;color:#fff;border-radius:.5rem;padding:.9rem 1rem;width:100%;font-weight:500}
+input:focus,textarea:focus{outline:2px solid #ffb400;border-color:#ffb400}
+@media(max-width:767px){body{padding-bottom:64px}}
 </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+<body class="antialiased">
 
-<!-- Preview banner -->
-<div class="fixed top-0 inset-x-0 z-[60] bg-amber-400 text-slate-900 text-xs sm:text-sm text-center px-3 py-1.5 font-medium leading-tight">
-  Website preview made for Good Neighbor Roofing, Inc. by Nick. Not the official site. Like it? Reply to my email to make it yours.
+<div class="bg-amber text-navy text-center text-[11px] sm:text-xs font-bold py-1.5 px-3 leading-snug">Website preview made for Good Neighbor Roofing, Inc. by Nick. Not the official site. Like it? Reply to my email to make it yours.</div>
+
+<header class="sticky top-0 z-50 bg-navy/95 backdrop-blur border-b border-white/10">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="#top" class="flex items-center gap-2.5">
+<span class="w-9 h-9 bg-gradient-to-br from-amber to-flame roofline flex items-end justify-center pb-1"><span class="w-2 h-3 bg-navy"></span></span>
+<span class="font-head uppercase tracking-wide text-lg sm:text-xl leading-none text-white">Good Neighbor <span class="text-amber">Roofing</span></span>
+</a>
+<nav class="hidden lg:flex gap-7 text-sm font-bold text-slate-300">
+<a href="#services" class="hover:text-amber">Services</a>
+<a href="#process" class="hover:text-amber">How It Works</a>
+<a href="#reviews" class="hover:text-amber">Reviews</a>
+<a href="#faq" class="hover:text-amber">FAQ</a>
+<a href="#contact" class="hover:text-amber">Contact</a>
+</nav>
+<a href="tel:+18134286999" class="btn bg-gradient-to-r from-amber to-flame text-navy font-extrabold rounded-full px-4 sm:px-5 py-2.5 text-sm flex items-center gap-2">
+<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>
+(813) 428-6999</a>
 </div>
-
-<!-- Nav -->
-<header class="sticky top-14 sm:top-10 z-50 bg-slate-900/95 backdrop-blur text-white shadow">
-  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-    <a href="#top" class="flex items-center gap-2 font-bold text-lg">
-      <span class="text-2xl">🏠</span>
-      <span>Good Neighbor Roofing</span>
-    </a>
-    <nav class="hidden md:flex items-center gap-6 text-sm text-slate-200">
-      <a href="#services" class="hover:text-amber-400">Services</a>
-      <a href="#why" class="hover:text-amber-400">Why Us</a>
-      <a href="#reviews" class="hover:text-amber-400">Reviews</a>
-      <a href="#area" class="hover:text-amber-400">Service Area</a>
-      <a href="#contact" class="hover:text-amber-400">Contact</a>
-    </nav>
-    <a href="tel:+18134286999" class="bg-amber-400 hover:bg-amber-300 text-slate-900 font-bold rounded-full px-4 py-2 text-sm">📞 (813) 428-6999</a>
-  </div>
 </header>
 
 <main id="top">
-<!-- Hero -->
-<section class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-red-900 text-white">
-  <div class="absolute inset-0 opacity-20" style="background:radial-gradient(circle at 80% 20%,#fbbf24,transparent 40%)"></div>
-  <div class="relative max-w-6xl mx-auto px-4 py-16 sm:py-24 grid md:grid-cols-2 gap-10 items-center">
-    <div>
-      <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-3 py-1 text-sm mb-5">
-        <span class="text-amber-400">★★★★★</span> 4.7 stars · 25 reviews
-      </div>
-      <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Tampa roofing done right, by a neighbor you can trust.</h1>
-      <p class="mt-5 text-lg text-slate-200">Good Neighbor Roofing, Inc. handles roof repair and replacement for Tampa homeowners, with honest communication and a clean job site from start to finish.</p>
-      <div class="mt-8 flex flex-col sm:flex-row gap-3">
-        <a href="tel:+18134286999" class="bg-amber-400 hover:bg-amber-300 text-slate-900 font-bold text-lg rounded-xl px-7 py-4 text-center shadow-lg">📞 Call Now</a>
-        <a href="#reviews" class="border border-white/40 hover:bg-white/10 rounded-xl px-7 py-4 text-center font-semibold">Read Customer Reviews</a>
-      </div>
-    </div>
-    <div class="hidden md:block">
-      <div class="rounded-3xl bg-gradient-to-br from-amber-400/20 to-white/5 border border-white/15 p-8">
-        <svg viewBox="0 0 200 140" class="w-full" fill="none">
-          <path d="M10 80 100 15l90 65" stroke="#fbbf24" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-          <rect x="35" y="78" width="130" height="55" rx="4" fill="#ffffff22" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
-          <rect x="88" y="95" width="25" height="38" fill="#fbbf24"/>
-        </svg>
-        <p class="text-center mt-4 text-slate-200 font-medium">Repairs · Replacements · Flat Roofs · Insurance Claims Help</p>
-      </div>
-    </div>
-  </div>
+<section class="relative overflow-hidden hero-glow stripes">
+<div class="max-w-6xl mx-auto px-4 pt-14 pb-28 sm:pt-20 sm:pb-36 grid lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-7">
+<p class="inline-flex items-center gap-2 border border-amber/40 text-amber rounded-full px-4 py-1.5 text-xs font-extrabold uppercase tracking-widest mb-6">Roofing Contractor · Tampa, FL</p>
+<h1 class="font-head uppercase font-bold text-white leading-[0.95] text-5xl sm:text-7xl lg:text-8xl">Tampa's <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber to-flame">Trusted</span> Roofing Team</h1>
+<p class="mt-6 text-lg sm:text-xl text-slate-300 max-w-xl font-medium">Honest roofers who show up, keep you posted, and leave your property clean. Roofs built to handle Florida.</p>
+<div class="mt-9 flex flex-col sm:flex-row gap-3">
+<a href="tel:+18134286999" class="btn bg-gradient-to-r from-amber to-flame text-navy font-extrabold text-lg rounded-xl px-8 py-4 text-center">Call Now</a>
+<a href="#contact" class="btn border-2 border-white/30 hover:border-amber hover:text-amber text-white font-extrabold text-lg rounded-xl px-8 py-4 text-center">Get a Free Estimate</a>
+</div>
+<div class="mt-9 flex items-center gap-4">
+<div class="text-amber text-2xl tracking-widest">★★★★★</div>
+<div class="leading-tight"><span class="font-head text-3xl text-white">4.7</span> <span class="text-slate-300 font-semibold text-sm">from 25 Google reviews</span></div>
+</div>
+</div>
+<div class="lg:col-span-5 hidden lg:block">
+<div class="relative">
+<div class="absolute -inset-4 bg-gradient-to-br from-amber/20 to-flame/10 blur-2xl rounded-full"></div>
+<div class="relative bg-steel/80 border border-white/10 rounded-3xl p-8 shingle">
+<div class="font-head uppercase text-amber tracking-widest text-sm">What neighbors say</div>
+<p class="mt-4 text-2xl font-bold text-white leading-snug">"A man with upmost integrity. I will definitely use his service again."</p>
+<div class="mt-5 flex items-center justify-between text-sm text-slate-400 font-semibold"><span class="text-amber">★★★★★</span><span>Verified Google review</span></div>
+<div class="mt-8 grid grid-cols-3 gap-3 text-center">
+<div class="bg-navy rounded-xl py-4"><div class="font-head text-3xl text-amber">4.7</div><div class="text-[11px] uppercase text-slate-400 font-bold">Rating</div></div>
+<div class="bg-navy rounded-xl py-4"><div class="font-head text-3xl text-amber">25</div><div class="text-[11px] uppercase text-slate-400 font-bold">Reviews</div></div>
+<div class="bg-navy rounded-xl py-4"><div class="font-head text-3xl text-amber">813</div><div class="text-[11px] uppercase text-slate-400 font-bold">Tampa</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 inset-x-0 h-16 sm:h-24 bg-ink cut-top"></div>
 </section>
 
-<!-- Services -->
-<section id="services" class="max-w-6xl mx-auto px-4 py-16">
-  <h2 class="text-3xl font-extrabold text-slate-900 text-center">Our Roofing Services</h2>
-  <p class="text-center text-slate-600 mt-2 max-w-2xl mx-auto">From small repairs to complete roof replacements on homes and outbuildings.</p>
-  <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-      <div class="text-3xl">🏠</div>
-      <h3 class="mt-3 font-bold text-lg">Roof Replacement</h3>
-      <p class="text-slate-600 mt-1 text-sm">Complete tear-off and replacement for homes that need a fresh, dependable roof.</p>
-    </div>
-    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-      <div class="text-3xl">🔧</div>
-      <h3 class="mt-3 font-bold text-lg">Roof Repair</h3>
-      <p class="text-slate-600 mt-1 text-sm">Leaks, damaged areas and wear addressed quickly so small problems don't become big ones.</p>
-    </div>
-    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-      <div class="text-3xl">📐</div>
-      <h3 class="mt-3 font-bold text-lg">Flat Roofing</h3>
-      <p class="text-slate-600 mt-1 text-sm">Careful work on flat and low-slope sections, which customers say aren't easy to get right.</p>
-    </div>
-    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-      <div class="text-3xl">📋</div>
-      <h3 class="mt-3 font-bold text-lg">Insurance Claim Help</h3>
-      <p class="text-slate-600 mt-1 text-sm">Support working through insurance coverage questions on roof damage projects.</p>
-    </div>
-    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-      <div class="text-3xl">⛈️</div>
-      <h3 class="mt-3 font-bold text-lg">Storm Damage</h3>
-      <p class="text-slate-600 mt-1 text-sm">Inspection and repair after Florida's heavy rain, wind and storm weather.</p>
-    </div>
-    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-      <div class="text-3xl">🛖</div>
-      <h3 class="mt-3 font-bold text-lg">Outbuildings &amp; Sheds</h3>
-      <p class="text-slate-600 mt-1 text-sm">Roofing for potting sheds, garages and other structures on your property.</p>
-    </div>
-  </div>
+<section class="bg-ink pb-14 -mt-1">
+<div class="max-w-6xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="flex items-center gap-3 p-4 rounded-xl bg-steel/60"><span class="text-amber text-2xl">⌂</span><span class="font-extrabold text-sm sm:text-base">Locally owned in Tampa</span></div>
+<div class="flex items-center gap-3 p-4 rounded-xl bg-steel/60"><span class="text-amber text-2xl">⚡</span><span class="font-extrabold text-sm sm:text-base">Fast response</span></div>
+<div class="flex items-center gap-3 p-4 rounded-xl bg-steel/60"><span class="text-amber text-2xl">✓</span><span class="font-extrabold text-sm sm:text-base">Free estimates</span></div>
+<div class="flex items-center gap-3 p-4 rounded-xl bg-steel/60"><span class="text-amber text-2xl">☎</span><span class="font-extrabold text-sm sm:text-base">Clear, steady communication</span></div>
+</div>
 </section>
 
-<!-- Why -->
-<section id="why" class="bg-slate-900 text-white py-16">
-  <div class="max-w-6xl mx-auto px-4">
-    <h2 class="text-3xl font-extrabold text-center">Why Choose Good Neighbor Roofing</h2>
-    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-      <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
-        <div class="text-3xl">🤝</div>
-        <h3 class="font-bold mt-3">Integrity</h3>
-        <p class="text-slate-300 text-sm mt-1">Customers describe owner Jim Fernandez as a man of the utmost integrity.</p>
-      </div>
-      <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
-        <div class="text-3xl">🧹</div>
-        <h3 class="font-bold mt-3">Clean Job Sites</h3>
-        <p class="text-slate-300 text-sm mt-1">Reviewers note the area was very clean after demolition.</p>
-      </div>
-      <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
-        <div class="text-3xl">💬</div>
-        <h3 class="font-bold mt-3">Clear Communication</h3>
-        <p class="text-slate-300 text-sm mt-1">You're kept posted throughout the project, including through insurance issues.</p>
-      </div>
-      <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
-        <div class="text-3xl">⭐</div>
-        <h3 class="font-bold mt-3">Highly Rated</h3>
-        <p class="text-slate-300 text-sm mt-1">4.7 stars from 25 customer reviews.</p>
-      </div>
-    </div>
-  </div>
+<section id="services" class="bg-ink pb-24 pt-8">
+<div class="max-w-6xl mx-auto px-4">
+<p class="font-head uppercase tracking-[0.25em] text-amber text-sm">What we do</p>
+<h2 class="font-head uppercase font-bold text-white text-4xl sm:text-6xl mt-2 leading-none">Roofing Services<br><span class="text-slate-500">Built for Tampa Weather</span></h2>
+<div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+<div class="card bg-steel border border-white/10 rounded-2xl p-7">
+<div class="w-14 h-14 rounded-xl bg-gradient-to-br from-amber to-flame flex items-center justify-center mb-5"><svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M3 12l9-8 9 8M5 10v10h14V10"/></svg></div>
+<h3 class="font-head uppercase text-2xl text-white">Roof Replacement</h3>
+<p class="mt-2 text-slate-300">Full tear-off and new roof installation, with the old materials hauled away and the site left clean.</p>
+</div>
+
+<div class="card bg-steel border border-white/10 rounded-2xl p-7">
+<div class="w-14 h-14 rounded-xl bg-gradient-to-br from-amber to-flame flex items-center justify-center mb-5"><svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.7 2.7-2.3-.6-.6-2.3z"/></svg></div>
+<h3 class="font-head uppercase text-2xl text-white">Roof Repair</h3>
+<p class="mt-2 text-slate-300">Fixing leaks, damaged sections and worn spots before a small problem becomes a big interior one.</p>
+</div>
+
+<div class="card bg-steel border border-white/10 rounded-2xl p-7">
+<div class="w-14 h-14 rounded-xl bg-gradient-to-br from-amber to-flame flex items-center justify-center mb-5"><svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M6 9V6m6 3V6m6 3V6M6 18v-3m6 3v-3m6 3v-3"/></svg></div>
+<h3 class="font-head uppercase text-2xl text-white">Flat Roofs</h3>
+<p class="mt-2 text-slate-300">Careful flat and low-slope roof work for additions, porches, sheds and outbuildings, where details matter most.</p>
+</div>
+
+<div class="card bg-steel border border-white/10 rounded-2xl p-7">
+<div class="w-14 h-14 rounded-xl bg-gradient-to-br from-amber to-flame flex items-center justify-center mb-5"><svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M7 16a4 4 0 010-8 5 5 0 019.6-1A4.5 4.5 0 0117 16zM11 13l-2 5h3l-1 4"/></svg></div>
+<h3 class="font-head uppercase text-2xl text-white">Storm Damage</h3>
+<p class="mt-2 text-slate-300">Assessing wind, rain and debris damage after Florida storms and making the roof watertight again.</p>
+</div>
+
+<div class="card bg-steel border border-white/10 rounded-2xl p-7">
+<div class="w-14 h-14 rounded-xl bg-gradient-to-br from-amber to-flame flex items-center justify-center mb-5"><svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div>
+<h3 class="font-head uppercase text-2xl text-white">Insurance Claim Help</h3>
+<p class="mt-2 text-slate-300">Guidance through roof-related insurance coverage questions, so the paperwork doesn't stall your project.</p>
+</div>
+
+<div class="card bg-steel border border-white/10 rounded-2xl p-7">
+<div class="w-14 h-14 rounded-xl bg-gradient-to-br from-amber to-flame flex items-center justify-center mb-5"><svg class="w-8 h-8 text-navy" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M21 21l-5.2-5.2M8 10.5l2 2 3-3.5"/></svg></div>
+<h3 class="font-head uppercase text-2xl text-white">Roof Inspections</h3>
+<p class="mt-2 text-slate-300">A close look at your roof's condition, with a plain-English explanation of what needs attention and what doesn't.</p>
+</div>
+
+</div>
+</div>
 </section>
 
-<!-- Reviews -->
-<section id="reviews" class="max-w-6xl mx-auto px-4 py-16">
-  <h2 class="text-3xl font-extrabold text-slate-900 text-center">What Customers Say</h2>
-  <p class="text-center text-slate-600 mt-2">4.7 ★ average from 25 reviews</p>
-  <div class="mt-10 grid md:grid-cols-3 gap-5">
-    <figure class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 flex flex-col">
-      <div class="text-amber-500 text-lg">★★★★★</div>
-      <blockquote class="mt-3 text-slate-700 flex-1">“The work exceeded my expectations and Jim Fernandez is a man with utmost integrity. I will definitely use his service again.”</blockquote>
-      <figcaption class="mt-4 text-sm font-semibold text-slate-500">✔ Verified customer</figcaption>
-    </figure>
-    <figure class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 flex flex-col">
-      <div class="text-amber-500 text-lg">★★★★★</div>
-      <blockquote class="mt-3 text-slate-700 flex-1">“Jim and his crew went above and beyond on the roof for my house and potting shed. The flat roof portion wasn't easy and I would not have entrusted it to another roofer.”</blockquote>
-      <figcaption class="mt-4 text-sm font-semibold text-slate-500">✔ Verified customer</figcaption>
-    </figure>
-    <figure class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 flex flex-col">
-      <div class="text-amber-500 text-lg">★★★★★</div>
-      <blockquote class="mt-3 text-slate-700 flex-1">“Jim was great through the process and working through some insurance coverage issues. Once the project started, they were done in two days and the area was very clean after demolition.”</blockquote>
-      <figcaption class="mt-4 text-sm font-semibold text-slate-500">✔ Verified customer</figcaption>
-    </figure>
-  </div>
+<section id="process" class="relative bg-navy stripes py-24">
+<div class="max-w-6xl mx-auto px-4">
+<p class="font-head uppercase tracking-[0.25em] text-amber text-sm">How it works</p>
+<h2 class="font-head uppercase font-bold text-white text-4xl sm:text-6xl mt-2 leading-none">Three Steps. No Runaround.</h2>
+<div class="mt-12 grid md:grid-cols-3 gap-6">
+<div class="relative bg-ink border border-white/10 rounded-2xl p-8 overflow-hidden">
+<span class="absolute -top-4 right-3 font-head text-[8rem] leading-none text-amber/10">1</span>
+<h3 class="font-head uppercase text-3xl text-amber relative">Call</h3>
+<p class="mt-3 text-slate-300 relative">Reach us at (813) 428-6999 and tell us what's going on with your roof.</p>
+</div>
+<div class="relative bg-ink border border-white/10 rounded-2xl p-8 overflow-hidden">
+<span class="absolute -top-4 right-3 font-head text-[8rem] leading-none text-amber/10">2</span>
+<h3 class="font-head uppercase text-3xl text-amber relative">Free Estimate</h3>
+<p class="mt-3 text-slate-300 relative">We look at the roof, talk through your options, and explain the work clearly.</p>
+</div>
+<div class="relative bg-ink border border-white/10 rounded-2xl p-8 overflow-hidden">
+<span class="absolute -top-4 right-3 font-head text-[8rem] leading-none text-amber/10">3</span>
+<h3 class="font-head uppercase text-3xl text-amber relative">Job Done Right</h3>
+<p class="mt-3 text-slate-300 relative">Our crew does the work, keeps you updated, and cleans up when finished.</p>
+</div>
+</div>
+</div>
 </section>
 
-<!-- Service area -->
-<section id="area" class="bg-gradient-to-br from-amber-50 to-orange-100 py-16">
-  <div class="max-w-4xl mx-auto px-4 text-center">
-    <div class="text-4xl">📍</div>
-    <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Serving Tampa, FL</h2>
-    <p class="mt-3 text-slate-700">Good Neighbor Roofing, Inc. is based in Tampa and serves homeowners in the Tampa area. Not sure if we cover your neighborhood? Give us a call and ask.</p>
-    <a href="tel:+18134286999" class="inline-block mt-6 bg-slate-900 hover:bg-slate-800 text-white font-bold rounded-xl px-6 py-3">Ask About Your Area</a>
-  </div>
+<section id="reviews" class="bg-ink py-24">
+<div class="max-w-6xl mx-auto px-4">
+<div class="flex flex-wrap items-end justify-between gap-4">
+<div>
+<p class="font-head uppercase tracking-[0.25em] text-amber text-sm">Reviews</p>
+<h2 class="font-head uppercase font-bold text-white text-4xl sm:text-6xl mt-2 leading-none">Neighbors Talk.<br><span class="text-slate-500">We Listen.</span></h2>
+</div>
+<div class="bg-steel rounded-2xl px-6 py-4 flex items-center gap-4">
+<span class="font-head text-5xl text-amber">4.7</span>
+<div class="leading-tight"><div class="text-amber tracking-widest">★★★★★</div><div class="text-sm text-slate-300 font-semibold">25 Google reviews</div></div>
+</div>
+</div>
+<div class="mt-12 grid lg:grid-cols-3 gap-6">
+<figure class="card bg-steel border border-white/10 rounded-2xl p-8 flex flex-col">
+<div class="font-head text-7xl text-amber leading-none h-10">“</div>
+<div class="text-amber text-xl tracking-widest mt-2">★★★★★</div>
+<blockquote class="mt-4 text-lg font-semibold text-white leading-relaxed flex-1">The work exceeded my expectations and Jim Fernandez is a man with upmost integrity, I will definitely use his service again.</blockquote>
+<figcaption class="mt-6 pt-5 border-t border-white/10 text-sm font-bold text-slate-400 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber"></span>Verified Google review</figcaption>
+</figure>
+<figure class="card bg-steel border border-white/10 rounded-2xl p-8 flex flex-col">
+<div class="font-head text-7xl text-amber leading-none h-10">“</div>
+<div class="text-amber text-xl tracking-widest mt-2">★★★★★</div>
+<blockquote class="mt-4 text-lg font-semibold text-white leading-relaxed flex-1">Jim and his crew went above and beyond with their service on the roof for my house and potting shed. The flat roof portion wasn't easy and I would not have entrusted it to another roofer. Would not trust or recommend any other company than GOOD NEIGHBOR ROOFING.</blockquote>
+<figcaption class="mt-6 pt-5 border-t border-white/10 text-sm font-bold text-slate-400 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber"></span>Verified Google review</figcaption>
+</figure>
+<figure class="card bg-steel border border-white/10 rounded-2xl p-8 flex flex-col">
+<div class="font-head text-7xl text-amber leading-none h-10">“</div>
+<div class="text-amber text-xl tracking-widest mt-2">★★★★★</div>
+<blockquote class="mt-4 text-lg font-semibold text-white leading-relaxed flex-1">Jim was great through the process and working through some insurance coverage issues. Once the project started, they were done in two days and the area was very clean after demolition.</blockquote>
+<figcaption class="mt-6 pt-5 border-t border-white/10 text-sm font-bold text-slate-400 flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber"></span>Verified Google review</figcaption>
+</figure>
+</div>
+</div>
 </section>
 
-<!-- Contact -->
-<section id="contact" class="max-w-4xl mx-auto px-4 py-16">
-  <h2 class="text-3xl font-extrabold text-slate-900 text-center">Contact Us</h2>
-  <div class="mt-8 bg-white rounded-3xl shadow-sm border border-slate-200 p-8 grid sm:grid-cols-2 gap-6 text-center sm:text-left">
-    <div>
-      <div class="text-sm uppercase tracking-wide text-slate-500 font-semibold">Phone</div>
-      <a href="tel:+18134286999" class="text-2xl font-extrabold text-red-700 hover:underline">(813) 428-6999</a>
-      <p class="text-slate-600 text-sm mt-1">Call for a roof estimate or to ask a question.</p>
-    </div>
-    <div>
-      <div class="text-sm uppercase tracking-wide text-slate-500 font-semibold">Location</div>
-      <p class="text-lg font-semibold">Tampa, FL</p>
-      <p class="text-slate-600 text-sm mt-1">Call for address and service details.</p>
-    </div>
-    <a href="tel:+18134286999" class="sm:col-span-2 bg-amber-400 hover:bg-amber-300 text-slate-900 font-bold text-lg rounded-xl px-7 py-4 text-center">📞 Call Now</a>
-  </div>
+<section class="relative bg-navy py-24 overflow-hidden">
+<div class="absolute inset-0 shingle opacity-70"></div>
+<div class="relative max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-center">
+<div>
+<p class="font-head uppercase tracking-[0.25em] text-amber text-sm">Service area</p>
+<h2 class="font-head uppercase font-bold text-white text-4xl sm:text-6xl mt-2 leading-none">Proudly Serving Tampa, FL <span class="text-amber">and Surrounding Areas</span></h2>
+<p class="mt-5 text-slate-300 text-lg max-w-lg">Based in Tampa and ready to look at your roof. Not sure if we cover your neighborhood? Just call and ask.</p>
+<a href="tel:+18134286999" class="btn inline-block mt-7 bg-gradient-to-r from-amber to-flame text-navy font-extrabold rounded-xl px-7 py-3.5">Ask About Your Area</a>
+</div>
+<div class="relative h-72 sm:h-80 rounded-3xl bg-steel border border-white/10 overflow-hidden">
+<div class="absolute inset-0 opacity-40" style="background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:36px 36px"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="absolute w-72 h-72 rounded-full border border-amber/20"></div>
+<div class="absolute w-48 h-48 rounded-full border border-amber/40"></div>
+<div class="absolute w-24 h-24 rounded-full bg-amber/20"></div>
+<div class="relative text-center">
+<div class="mx-auto w-12 h-12 bg-gradient-to-br from-amber to-flame rounded-full rounded-br-none rotate-45 flex items-center justify-center"><span class="w-4 h-4 bg-navy rounded-full -rotate-45"></span></div>
+<div class="font-head uppercase text-3xl text-white mt-3">Tampa, FL</div>
+<div class="text-xs uppercase tracking-widest text-amber font-bold">Home base</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="faq" class="bg-ink py-24">
+<div class="max-w-3xl mx-auto px-4">
+<p class="font-head uppercase tracking-[0.25em] text-amber text-sm">FAQ</p>
+<h2 class="font-head uppercase font-bold text-white text-4xl sm:text-6xl mt-2 leading-none">Roofing Questions, Answered</h2>
+<div class="mt-10 space-y-3">
+<details class="bg-steel rounded-xl border border-white/10 p-5">
+<summary class="flex justify-between items-center gap-4 font-extrabold text-lg text-white">How do I know if I need a repair or a full replacement?<span class="plus text-amber text-3xl leading-none">+</span></summary>
+<p class="mt-3 text-slate-300">It depends on the age and condition of the roof and how widespread the damage is. A roofer can inspect it and explain whether a repair makes sense or whether replacement is the better long-term move.</p>
+</details>
+<details class="bg-steel rounded-xl border border-white/10 p-5">
+<summary class="flex justify-between items-center gap-4 font-extrabold text-lg text-white">Can you help with insurance claims?<span class="plus text-amber text-3xl leading-none">+</span></summary>
+<p class="mt-3 text-slate-300">Customers have mentioned working through insurance coverage questions with us. Call to talk about your situation and what documentation of the roof damage may be helpful.</p>
+</details>
+<details class="bg-steel rounded-xl border border-white/10 p-5">
+<summary class="flex justify-between items-center gap-4 font-extrabold text-lg text-white">How long does a roofing project usually take?<span class="plus text-amber text-3xl leading-none">+</span></summary>
+<p class="mt-3 text-slate-300">It varies with roof size, design, materials and weather. After looking at your roof we can give you a realistic timeline for your project.</p>
+</details>
+<details class="bg-steel rounded-xl border border-white/10 p-5">
+<summary class="flex justify-between items-center gap-4 font-extrabold text-lg text-white">What should I do if my roof is leaking right now?<span class="plus text-amber text-3xl leading-none">+</span></summary>
+<p class="mt-3 text-slate-300">Move belongings away from the leak, place a container underneath, and call us as soon as you can. Taking a few photos of the damage can also help with the estimate and any insurance conversation.</p>
+</details>
+</div>
+</div>
+</section>
+
+<section class="relative bg-gradient-to-r from-amber to-flame py-20 overflow-hidden">
+<div class="absolute inset-0 opacity-20" style="background-image:repeating-linear-gradient(135deg,#0b1624 0 2px,transparent 2px 24px)"></div>
+<div class="relative max-w-4xl mx-auto px-4 text-center">
+<h2 class="font-head uppercase font-bold text-navy text-5xl sm:text-7xl leading-none">Ready to get started?</h2>
+<p class="mt-4 text-navy/80 font-bold text-lg">Call today for a free estimate on your Tampa roof.</p>
+<a href="tel:+18134286999" class="btn inline-flex items-center gap-3 mt-8 bg-navy text-white font-extrabold text-xl sm:text-2xl rounded-full px-9 py-4">
+<svg class="w-6 h-6 text-amber" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>(813) 428-6999</a>
+</div>
+</section>
+
+<section id="contact" class="bg-navy py-24">
+<div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-12">
+<div>
+<p class="font-head uppercase tracking-[0.25em] text-amber text-sm">Contact</p>
+<h2 class="font-head uppercase font-bold text-white text-4xl sm:text-6xl mt-2 leading-none">Get Your Free Estimate</h2>
+<p class="mt-5 text-slate-300 text-lg max-w-md">Tell us a little about your roof and we'll get back to you. Prefer to talk? Just call.</p>
+<div class="mt-8 space-y-4">
+<a href="tel:+18134286999" class="card flex items-center gap-4 bg-steel border border-white/10 rounded-xl p-5">
+<span class="w-12 h-12 rounded-lg bg-gradient-to-br from-amber to-flame text-navy flex items-center justify-center text-xl font-extrabold">☎</span>
+<span><span class="block text-xs uppercase tracking-widest text-slate-400 font-bold">Phone</span><span class="font-head text-2xl text-white">(813) 428-6999</span></span>
+</a>
+<div class="flex items-center gap-4 bg-steel border border-white/10 rounded-xl p-5">
+<span class="w-12 h-12 rounded-lg bg-gradient-to-br from-amber to-flame text-navy flex items-center justify-center text-xl font-extrabold">⌖</span>
+<span><span class="block text-xs uppercase tracking-widest text-slate-400 font-bold">Location</span><span class="font-head text-2xl text-white">Tampa, FL</span></span>
+</div>
+</div>
+</div>
+<form onsubmit="event.preventDefault();document.getElementById('note').classList.remove('hidden')" class="bg-ink border border-white/10 rounded-3xl p-6 sm:p-9 space-y-4">
+<div><label class="block text-sm font-bold text-slate-300 mb-1.5" for="n">Name</label><input id="n" type="text" placeholder="Your name"></div>
+<div><label class="block text-sm font-bold text-slate-300 mb-1.5" for="p">Phone</label><input id="p" type="tel" placeholder="(813) 555-0123"></div>
+<div><label class="block text-sm font-bold text-slate-300 mb-1.5" for="m">How can we help?</label><textarea id="m" rows="4" placeholder="Leak, storm damage, new roof..."></textarea></div>
+<button type="submit" class="btn w-full bg-gradient-to-r from-amber to-flame text-navy font-extrabold text-lg rounded-xl py-4">Request My Free Estimate</button>
+<p id="note" class="hidden text-sm text-amber font-bold text-center">This form is a preview only. Please call (813) 428-6999 to reach Good Neighbor Roofing.</p>
+</form>
+</div>
 </section>
 </main>
 
-<footer class="bg-slate-900 text-slate-300 py-8 text-center text-sm">
-  <div class="max-w-6xl mx-auto px-4">
-    <p class="font-bold text-white">Good Neighbor Roofing, Inc.</p>
-    <p class="mt-1">Roofing contractor · Tampa, FL · <a href="tel:+18134286999" class="hover:text-amber-400">(813) 428-6999</a></p>
-    <p class="mt-3 text-xs text-slate-500">Website preview made by Nick. Not the official site of Good Neighbor Roofing, Inc.</p>
-  </div>
+<footer class="bg-[#070e18] border-t border-white/10 py-10">
+<div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between gap-6 text-sm text-slate-400">
+<div>
+<div class="font-head uppercase text-2xl text-white tracking-wide">Good Neighbor <span class="text-amber">Roofing, Inc.</span></div>
+<p class="mt-1">Roofing contractor · Tampa, FL</p>
+</div>
+<div class="md:text-right">
+<a href="tel:+18134286999" class="font-bold text-white hover:text-amber text-lg">(813) 428-6999</a>
+<p class="mt-1">Tampa, FL</p>
+<p class="mt-1">© <script>document.write(new Date().getFullYear())</script> Good Neighbor Roofing, Inc. All rights reserved.</p>
+</div>
+</div>
 </footer>
 
-<a href="tel:+18134286999" class="md:hidden fixed bottom-4 right-4 z-50 bg-red-700 text-white font-bold rounded-full px-5 py-3 shadow-xl">📞 Call</a>
+<a href="tel:+18134286999" class="md:hidden fixed bottom-0 inset-x-0 z-50 h-16 bg-gradient-to-r from-amber to-flame text-navy font-extrabold text-lg flex items-center justify-center gap-3 shadow-[0_-8px_24px_rgba(0,0,0,.4)]">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>
+Tap to Call · (813) 428-6999</a>
+
 </body>
 </html>
